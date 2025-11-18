@@ -1,0 +1,1 @@
+This project uses a Raspberry Pi running Linux to automatically email a monthly report of personal outgoings and subscriptions. The system reads data from a JSON file, formats it into a readable report, and sends it to a specified email address on the 1st of each month at 9:00 AM using Gmail’s SMTP service.
