@@ -1,0 +1,8 @@
+{
+  "outgoings": [
+    { "name": "Netflix", "amount": "£12.99" },
+    { "name": "Spotify", "amount": "£12.99" },
+    { "name": "Amazon Prime", "amount": "£8.99" }
+    // etc...
+  ]
+}
